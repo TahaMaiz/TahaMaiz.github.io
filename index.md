@@ -52,4 +52,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+The lab I liked the most was the linked list since it thought me a lot about searching algorithms and at the same time it was the most difficult too.
